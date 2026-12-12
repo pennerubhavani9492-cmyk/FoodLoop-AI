@@ -1,0 +1,57 @@
+record_id,day_of_week,category,shelter_occupancy_pct,is_weekend_or_holiday,requested_meals_kg,data_source
+1,Monday,Cooked Meals,72.0,0,46.5,synthetic_demo_v1
+2,Tuesday,Cooked Meals,74.0,0,48.0,synthetic_demo_v1
+3,Wednesday,Cooked Meals,78.0,0,51.2,synthetic_demo_v1
+4,Thursday,Cooked Meals,80.0,0,53.0,synthetic_demo_v1
+5,Friday,Cooked Meals,86.0,0,59.5,synthetic_demo_v1
+6,Saturday,Cooked Meals,92.0,1,68.0,synthetic_demo_v1
+7,Sunday,Cooked Meals,90.0,1,65.5,synthetic_demo_v1
+8,Monday,Bakery & Bread,68.0,0,22.0,synthetic_demo_v1
+9,Tuesday,Bakery & Bread,71.0,0,23.5,synthetic_demo_v1
+10,Wednesday,Bakery & Bread,75.0,0,25.0,synthetic_demo_v1
+11,Thursday,Bakery & Bread,77.0,0,26.4,synthetic_demo_v1
+12,Friday,Bakery & Bread,84.0,0,30.2,synthetic_demo_v1
+13,Saturday,Bakery & Bread,89.0,1,34.5,synthetic_demo_v1
+14,Sunday,Bakery & Bread,88.0,1,33.8,synthetic_demo_v1
+15,Monday,Fresh Produce,70.0,0,29.0,synthetic_demo_v1
+16,Tuesday,Fresh Produce,73.0,0,31.0,synthetic_demo_v1
+17,Wednesday,Fresh Produce,76.0,0,33.2,synthetic_demo_v1
+18,Thursday,Fresh Produce,79.0,0,34.8,synthetic_demo_v1
+19,Friday,Fresh Produce,85.0,0,38.5,synthetic_demo_v1
+20,Saturday,Fresh Produce,91.0,1,43.0,synthetic_demo_v1
+21,Sunday,Fresh Produce,87.0,1,40.4,synthetic_demo_v1
+22,Monday,Dairy & Refrigerated,65.0,0,16.5,synthetic_demo_v1
+23,Tuesday,Dairy & Refrigerated,70.0,0,18.0,synthetic_demo_v1
+24,Wednesday,Dairy & Refrigerated,72.0,0,19.1,synthetic_demo_v1
+25,Thursday,Dairy & Refrigerated,75.0,0,20.2,synthetic_demo_v1
+26,Friday,Dairy & Refrigerated,81.0,0,22.8,synthetic_demo_v1
+27,Saturday,Dairy & Refrigerated,86.0,1,25.5,synthetic_demo_v1
+28,Sunday,Dairy & Refrigerated,84.0,1,24.6,synthetic_demo_v1
+29,Monday,Packaged & Dry Goods,66.0,0,24.0,synthetic_demo_v1
+30,Tuesday,Packaged & Dry Goods,69.0,0,25.5,synthetic_demo_v1
+31,Wednesday,Packaged & Dry Goods,74.0,0,27.2,synthetic_demo_v1
+32,Thursday,Packaged & Dry Goods,76.0,0,28.5,synthetic_demo_v1
+33,Friday,Packaged & Dry Goods,82.0,0,31.4,synthetic_demo_v1
+34,Saturday,Packaged & Dry Goods,88.0,1,35.0,synthetic_demo_v1
+35,Sunday,Packaged & Dry Goods,85.0,1,33.2,synthetic_demo_v1
+36,Monday,Beverages,62.0,0,14.0,synthetic_demo_v1
+37,Tuesday,Beverages,68.0,0,15.5,synthetic_demo_v1
+38,Wednesday,Beverages,70.0,0,16.2,synthetic_demo_v1
+39,Thursday,Beverages,74.0,0,17.8,synthetic_demo_v1
+40,Friday,Beverages,80.0,0,19.9,synthetic_demo_v1
+41,Saturday,Beverages,87.0,1,23.2,synthetic_demo_v1
+42,Sunday,Beverages,83.0,1,21.5,synthetic_demo_v1
+43,Monday,Cooked Meals,85.0,1,58.5,synthetic_demo_v1
+44,Tuesday,Cooked Meals,60.0,0,38.0,synthetic_demo_v1
+45,Wednesday,Cooked Meals,90.0,0,61.0,synthetic_demo_v1
+46,Thursday,Cooked Meals,64.0,0,41.5,synthetic_demo_v1
+47,Friday,Cooked Meals,95.0,1,71.0,synthetic_demo_v1
+48,Saturday,Cooked Meals,76.0,1,55.0,synthetic_demo_v1
+49,Sunday,Cooked Meals,68.0,1,49.5,synthetic_demo_v1
+50,Monday,Fresh Produce,82.0,0,35.5,synthetic_demo_v1
+51,Tuesday,Fresh Produce,58.0,0,24.0,synthetic_demo_v1
+52,Wednesday,Bakery & Bread,88.0,0,31.2,synthetic_demo_v1
+53,Thursday,Bakery & Bread,62.0,0,20.8,synthetic_demo_v1
+54,Friday,Dairy & Refrigerated,92.0,1,28.4,synthetic_demo_v1
+55,Saturday,Packaged & Dry Goods,94.0,1,38.6,synthetic_demo_v1
+56,Sunday,Fresh Produce,93.0,1,44.8,synthetic_demo_v1

@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+env/
+*.egg-info/
+dist/
+build/
+
+# Database & Env
+*.db
+*.sqlite
+*.sqlite3
+.env
+backend/.env
+
+# ML artifacts generated at runtime (optional keep or retrain)
+backend/app/ai/artifacts/*.joblib
+
+# Node / Frontend
+node_modules/
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+*.log
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,10 @@
+node_modules/
+venv/
+.venv/
+__pycache__/
+*.pyc
+.env
+foodloop.db
+backend/create_admin.py
+backend/reset_admin.py
+backend/check_db.py
